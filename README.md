@@ -72,6 +72,8 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Top-K Recommendations | Return each user's highest-scoring unseen items with deterministic ranking and a configurable result limit. | https://www.tensortonic.com/problems/top-k-recommendations |
 | Word Count Dictionary | Count token occurrences in text and return a dictionary mapping each distinct word to its frequency. | https://www.tensortonic.com/problems/word-count-dict |
 | Implement z-Score Standardization | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. | https://www.tensortonic.com/problems/zscore-standardization |
+| Authorize a Tool Call |  | https://www.tensortonic.com/projects/react-agent/react-authorize-tool |
+| Parse a ReAct Step |  | https://www.tensortonic.com/projects/react-agent/react-parse-step |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/surwasekhandu308)
 <!-- tensortonic:end -->
